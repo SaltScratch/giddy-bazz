@@ -21,7 +21,6 @@ giddy-bazz-install-flatpaks:
                           com.github.tchx84.Flatseal \
                           io.github.flattool.Ignition \
                           org.gnome.FileRoller \
-                          page.codeberg.libre_menu_editor.LibreMenuEditor \
                           org.gnome.SimpleScan \
                           org.gnome.TextEditor \
                           org.libreoffice.LibreOffice
@@ -37,6 +36,7 @@ giddy-bazz-install-more-flatpaks:
     echo "Installing more flatpaks..."
 
     flatpak install -y -u ca.desrt.dconf-editor \
+                          page.codeberg.libre_menu_editor.LibreMenuEditor \
                           com.usebottles.bottles \
                           io.github.pwr_solaar.solaar \
                           it.mijorus.gearlever \
