@@ -4,11 +4,11 @@ default:
 
 # Post-install setup
 [group('Install')]
-giddy-blue-post-install: giddy-blue-install-flatpaks giddy-blue-setup-user-dirs giddy-blue-configure-firefox giddy-blue-setup-git giddy-blue-mount-drives giddy-blue-install-horizon-client
+giddy-bazz-post-install: giddy-bazz-install-flatpaks giddy-bazz-setup-user-dirs giddy-bazz-configure-firefox giddy-bazz-setup-git giddy-bazz-mount-drives giddy-bazz-install-horizon-client
 
 # Install flatpaks
 [group('Install')]
-giddy-blue-install-flatpaks:
+giddy-bazz-install-flatpaks:
     #!/usr/bin/env bash
     set -euo pipefail
 
@@ -30,7 +30,7 @@ giddy-blue-install-flatpaks:
 
 # Install more flatpaks
 [group('Install')]
-giddy-blue-install-more-flatpaks:
+giddy-bazz-install-more-flatpaks:
     #!/usr/bin/env bash
     set -euo pipefail
 
@@ -53,7 +53,7 @@ giddy-blue-install-more-flatpaks:
 
 # Configure Firefox
 [group('Setup')]
-giddy-blue-configure-firefox:
+giddy-bazz-configure-firefox:
     #!/usr/bin/env bash
     set -euo pipefail
 
@@ -74,7 +74,7 @@ giddy-blue-configure-firefox:
 
 # Setup Git
 [group('Setup')]
-giddy-blue-setup-git:
+giddy-bazz-setup-git:
     #!/usr/bin/env bash
     set -euo pipefail
 
@@ -93,7 +93,7 @@ giddy-blue-setup-git:
 
 # Mount drives
 [group('Setup')]
-giddy-blue-mount-drives:
+giddy-bazz-mount-drives:
     #!/usr/bin/env bash
     set -euo pipefail
 
@@ -107,7 +107,7 @@ giddy-blue-mount-drives:
 
 # Install Horizon Client
 [group('Install')]
-giddy-blue-install-horizon-client:
+giddy-bazz-install-horizon-client:
     #!/usr/bin/env bash
     set -euo pipefail
 
@@ -119,7 +119,7 @@ giddy-blue-install-horizon-client:
 
 # Setup User Directories
 [group('Setup')]
-giddy-blue-setup-user-dirs:
+giddy-bazz-setup-user-dirs:
     #!/usr/bin/env bash
     set -euo pipefail
 
