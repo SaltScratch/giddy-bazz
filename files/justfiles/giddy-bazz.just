@@ -37,7 +37,6 @@ giddy-bazz-install-more-flatpaks:
     echo "Installing more flatpaks..."
 
     flatpak install -y -u ca.desrt.dconf-editor \
-                          com.ranfdev.DistroShelf \
                           com.usebottles.bottles \
                           io.github.pwr_solaar.solaar \
                           it.mijorus.gearlever \
