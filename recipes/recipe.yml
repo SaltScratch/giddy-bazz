@@ -18,13 +18,17 @@ modules:
         destination: / # copies files/system/* (* means everything inside it) into your image's root folder /
 
   - type: dnf
-    repos:
-      copr:
-        - atim/starship
+    # repos:
+    #   copr:
+    #     - atim/starship
     install:
       packages:
-        - micro
-        - starship
+        - cargo
+        - docker-cli
+        - docker-compose
+        - gh
+        - nextcloud-client
+        - nextcloud-client-nautilus
     remove:
       packages:
         # example: removing firefox (in favor of the flatpak)
@@ -34,12 +38,21 @@ modules:
 
   - type: default-flatpaks
     configurations:
-      - notify: true # Send notification after install/uninstall is finished (true/false)
-        scope: system
-        # If no repo information is specified, Flathub will be used by default
-        install: # system flatpaks we want all users to have and not remove
-          - org.mozilla.firefox
-          - org.gnome.Loupe
-      - scope: user # Also add Flathub user repo, but no user packages
+      - notify: false # Send notification after install/uninstall is finished (true/false)
+        scope: user
 
   - type: signing # this sets up the proper policy & signing files for signed images to work fully
+
+  - type: justfiles
+    validate: true
+    install: true
+
+  - type: gnome-extensions
+    install:
+      - AppIndicator and KStatusNotifierItem Support
+      - Caffeine
+      - Dash to Panel
+      - Forge
+      - App Grid Wizard
+
+  - type: gschema-overrides
