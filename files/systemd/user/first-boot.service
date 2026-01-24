@@ -1,0 +1,14 @@
+[Unit]
+Before=systemd-user-sessions.service
+Wants=network-online.target
+After=network-online.target
+ConditionPathExists=!$HOME/.config/first-boot-done
+
+[Service]
+Type=oneshot
+ExecStart=$HOME/.scripts/first-boot.sh
+ExecStartPost=/usr/bin/touch $HOME/.config/first-boot-done
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target

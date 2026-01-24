@@ -40,10 +40,7 @@ modules:
     configurations:
       - notify: false # Send notification after install/uninstall is finished (true/false)
         scope: user
-        install: # system flatpaks we want all users to have and not remove
-          - org.mozilla.firefox
-          - org.mozilla.Thunderbird
-          - com.mattjakeman.ExtensionManager
+        install: 
           - com.visualstudio.code
           - com.github.tchx84.Flatseal
           - io.github.flattool.Ignition
@@ -79,3 +76,8 @@ modules:
       - App Grid Wizard
 
   - type: gschema-overrides
+
+  - type: systemd
+    user:
+      enabled:
+        - first-boot.service
