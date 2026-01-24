@@ -6,7 +6,7 @@ default:
 [group('Install')]
 giddy-bazz-post-install: giddy-bazz-install-flatpaks giddy-bazz-setup-user-dirs giddy-bazz-configure-firefox giddy-bazz-setup-git giddy-bazz-mount-drives giddy-bazz-install-horizon-client
 
-# Install flatpaks
+# Install essential flatpaks
 [group('Install')]
 giddy-bazz-install-flatpaks:
     #!/usr/bin/env bash
@@ -16,37 +16,7 @@ giddy-bazz-install-flatpaks:
 
     flatpak install -y -u org.mozilla.firefox \
                           org.mozilla.Thunderbird \
-                          com.mattjakeman.ExtensionManager \
-                          com.visualstudio.code \
-                          com.github.tchx84.Flatseal \
-                          io.github.flattool.Ignition \
-                          org.gnome.FileRoller \
-                          org.gnome.SimpleScan \
-                          org.gnome.TextEditor \
-                          org.libreoffice.LibreOffice
-    flatpak update -y
-    echo "Installation complete."
-
-# Install more flatpaks
-[group('Install')]
-giddy-bazz-install-more-flatpaks:
-    #!/usr/bin/env bash
-    set -euo pipefail
-
-    echo "Installing more flatpaks..."
-
-    flatpak install -y -u ca.desrt.dconf-editor \
-                          page.codeberg.libre_menu_editor.LibreMenuEditor \
-                          com.usebottles.bottles \
-                          io.github.pwr_solaar.solaar \
-                          it.mijorus.gearlever \
-                          org.gnome.Boxes \
-                          com.discordapp.Discord \
-                          com.heroicgameslauncher.hgl \
-                          com.spotify.Client \
-                          io.github.Faugus.faugus-launcher \
-                          org.videolan.VLC \
-                          org.fedoraproject.MediaWriter
+                          com.mattjakeman.ExtensionManager
     flatpak update -y
     echo "Installation complete."
 
