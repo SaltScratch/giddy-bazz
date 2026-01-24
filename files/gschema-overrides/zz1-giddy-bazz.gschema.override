@@ -1,6 +1,3 @@
-[org.gnome.shell]
-enabled-extensions=['app-grid-wizard@mirzadeh.pro', 'appindicatorsupport@rgcjonas.gmail.com', 'caffeine@patapon.info', 'dash-to-panel@jderose9.github.com', 'forge@jmmaranan.com']
-
 [org.gnome.desktop.interface]
 text-scaling-factor=1.5
 cursor-size=48
@@ -10,8 +7,16 @@ enable-hot-corners=false
 [org.gnome.desktop.wm.preferences]
 button-layout=':minimize,maximize,close'
 
-[org.gnome.shell.overrides]
-edge-tiling=false
+[org.gnome.shell]
+enabled-extensions=['app-grid-wizard@mirzadeh.pro', 'appindicatorsupport@rgcjonas.gmail.com', 'caffeine@patapon.info', 'dash-to-panel@jderose9.github.com', 'forge@jmmaranan.com']
+
+[org.gnome.shell.extensions.app-grid-wizard]
+enabled=true
+folder-chrome-apps=false
+folder-science=false
+folder-universal-access=false
+folder-waydroid=false
+folder-wine=false
 
 [org.gnome.shell.extensions.dash-to-panel]
 multi-monitors=false
@@ -25,10 +30,6 @@ dnd-center-layout='swap'
 stacked-tiling-mode-enabled=false
 tabbed-tiling-mode-enabled=false
 
-[org.gnome.shell.extensions.app-grid-wizard]
-enabled=true
-folder-chrome-apps=false
-folder-science=false
-folder-universal-access=false
-folder-waydroid=false
-folder-wine=false
+[org.gnome.shell.overrides]
+edge-tiling=false
+

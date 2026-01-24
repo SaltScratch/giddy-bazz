@@ -4,7 +4,7 @@ default:
 
 # Post-install setup
 [group('Install')]
-giddy-bazz-post-install: giddy-bazz-install-flatpaks giddy-bazz-setup-user-dirs giddy-bazz-configure-firefox giddy-bazz-setup-git giddy-bazz-mount-drives giddy-bazz-enable-gnome-extensions giddy-bazz-install-horizon-client
+giddy-bazz-post-install: giddy-bazz-install-flatpaks giddy-bazz-setup-user-dirs giddy-bazz-configure-firefox giddy-bazz-setup-git giddy-bazz-mount-drives giddy-bazz-install-horizon-client
 
 # Install essential flatpaks
 [group('Install')]
@@ -109,16 +109,3 @@ giddy-bazz-setup-user-dirs:
     rm -rf $HOME/Templates
     rm -rf $HOME/Videos
     rm -rf $HOME/Documents
-
-# Enable Gnome Extensions
-[group('Setup')]
-giddy-bazz-enable-gnome-extensions:
-    #!/usr/bin/env bash
-    set -euo pipefail
-
-    echo "Enabling Gnome Extensions..."
-    gnome-extensions enable app-grid-wizard@mirzadeh.pro
-    gnome-extensions enable appindicatorsupport@rgcjonas.gmail.com
-    gnome-extensions enable caffeine@patapon.info
-    gnome-extensions enable dash-to-panel@jderose9.github.com
-    gnome-extensions enable forge@jmmaranan.com
