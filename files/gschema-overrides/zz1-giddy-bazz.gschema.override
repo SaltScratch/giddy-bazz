@@ -13,6 +13,7 @@ enabled-extensions=['app-grid-wizard@mirzadeh.pro', 'appindicatorsupport@rgcjona
 [org.gnome.shell.extensions.app-grid-wizard]
 enabled=true
 folder-chrome-apps=false
+folder-graphics=false
 folder-science=false
 folder-universal-access=false
 folder-waydroid=false
